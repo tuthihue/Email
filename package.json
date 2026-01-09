@@ -1,0 +1,8 @@
+{
+  "name": "alobo-email-sender",
+  "version": "1.0.0",
+  "main": "send.js",
+  "dependencies": {
+    "nodemailer": "^6.9.0"
+  }
+}
